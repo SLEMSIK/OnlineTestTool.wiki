@@ -44,5 +44,7 @@
 ![image](https://user-images.githubusercontent.com/84916321/213929058-244447f0-33b8-4be2-adbc-928190e96323.png)
 >
      9. Установка express
-**Переходим в корневую папку проекта и открываем через терминал. Прописываем команду "npm install express --save"**
+**Переходим в корневую папку проекта и открываем через терминал. **
+
+**Прописываем команду "npm install express --save"**<br><br>
 ![image](https://user-images.githubusercontent.com/84916321/213929308-40536f9d-35ea-4d8d-8cab-149265ec480f.png)
